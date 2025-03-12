@@ -1,0 +1,16 @@
+{
+  "name": "ionicons-fonts",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Icon fonts for ionicons",
+  "scripts": {
+    "build": "node ./scripts/build.mjs"
+  },
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "ionicons": "^7.4.0",
+    "rxjs": "^7.8.2",
+    "svgtofont": "^6.3.0"
+  }
+}
