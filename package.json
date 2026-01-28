@@ -11,6 +11,6 @@
   "dependencies": {
     "ionicons": "^7.4.0",
     "rxjs": "^7.8.2",
-    "svgtofont": "^6.3.0"
+    "svgtofont": "^6.5.1"
   }
 }
